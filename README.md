@@ -1,22 +1,13 @@
 # Sarthak Srivastava
 
-I'm a dual-degree student at BITS Pilani (B.E. Mechanical Engineering + M.Sc. Mathematics, graduating 2028). I work on data science and machine learning for industrial, engineering and regional economic data, with a particular interest in Japan.
+Dual-degree student at BITS Pilani (Mechanical Engineering and Mathematics, graduating 2028). I like working with Japanese public data and with machine learning for engineering problems.
 
-## Selected projects
+**[japan-manufacturing-analysis](https://github.com/SarthakDT/japan-manufacturing-analysis)**: why manufacturing productivity differs across Japan's 47 prefectures, using the e-Stat API
 
-| Project | What it does |
-|---|---|
-| [japan-manufacturing-analysis](https://github.com/SarthakDT/japan-manufacturing-analysis) | Benchmarks manufacturing productivity across Japan's 47 prefectures: e-Stat API pipeline, DuckDB/SQL layer, shift-share analysis and a Streamlit dashboard |
-| [jasm_real_estate_spatial_ML](https://github.com/SarthakDT/jasm_real_estate_spatial_ML) | Studies land prices around TSMC's Kumamoto fab using Japan's two official land-price surveys, difference-in-differences and placebo tests |
-| [ECG-CNN](https://github.com/SarthakDT/ECG-CNN) | Classifies ECG recordings as calm or excited with a two-input 1-D CNN |
-| [Japan-PM-Sim-Modular](https://github.com/SarthakDT/Japan-PM-Sim-Modular) | A desktop political simulation covering all 47 prefectures |
+**[jasm_real_estate_spatial_ML](https://github.com/SarthakDT/jasm_real_estate_spatial_ML)**: land prices around TSMC's new fab in Kumamoto
 
-## Tools
+**[Japan-PM-Sim-Modular](https://github.com/SarthakDT/Japan-PM-Sim-Modular)**: a desktop game where you play Japan's Prime Minister
 
-Python, SQL, pandas, scikit-learn, PyTorch, TensorFlow, GeoPandas, Streamlit, DuckDB, OpenFOAM
+I mostly use Python, SQL, PyTorch and OpenFOAM. I speak English, Hindi and some Japanese (JLPT N4).
 
-## Contact
-
-- Email: sarthaksr585@gmail.com
-- LinkedIn: [sarthak-srivastava-6598a2210](https://www.linkedin.com/in/sarthak-srivastava-6598a2210)
-- Languages: English, Hindi, Japanese (JLPT N4)
+sarthaksr585@gmail.com | [LinkedIn](https://www.linkedin.com/in/sarthak-srivastava-6598a2210)
